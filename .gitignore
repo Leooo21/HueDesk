@@ -1,0 +1,14 @@
+bin/
+obj/
+dist/
+installer/*-Setup.exe
+
+*.user
+*.suo
+*.cache
+*.log
+
+desktop-icon-layout.json
+
+.vs/
+.vscode/*.user
